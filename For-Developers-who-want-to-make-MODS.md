@@ -11,7 +11,6 @@ pip install -r requirements.txt
 .
 ├── bingwallpaper.py
 ├── bingwallpaper.pyproject
-├── DOCUMENTATION
 ├── extract.py
 ├── icons
 │   ├── close_dark.png
