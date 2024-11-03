@@ -13,12 +13,18 @@ pip install -r requirements.txt
 ├── bingwallpaper.pyproject
 ├── extract.py
 ├── icons
-│   ├── close_dark.png
-│   ├── close_light.png
-│   ├── icon.png
+|   └── close_dark.png
+|   ├── close_light.png
+|   ├── collection_dark.png
+|   ├── collection_light.png
+|   ├── favorite_dark-fill.png
+|   ├── favorite_dark.png
+|   ├── favorite_light-fill.png
+|   ├── favorite_light.png
 |   ├── icon_big.png
-│   ├── refresh_dark.png
-│   └── refresh_light.png
+|   ├── icon.png
+|   ├── refresh_dark.png
+|   └── refresh_light.png
 ├── install.sh
 ├── LICENSE
 ├── pysidedeploy.spec
